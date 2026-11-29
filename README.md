@@ -24,6 +24,9 @@ Adaptive fitness, football and eggetarian nutrition coach. It's a Progressive We
 
 The key is stored only on your phone and is sent only to Google.
 
+## 3b. Backup AI (if Gemini says "limit reached")
+In **Settings → Free AI** you can also paste a free **Groq** key (console.groq.com/keys) or **OpenRouter** key (openrouter.ai/settings/keys). If one service fails, the app switches to the next automatically.
+
 ## 4. Optional: cloud backup with Firebase
 
 Without Firebase, all your data is saved on your phone. To back it up as well:
